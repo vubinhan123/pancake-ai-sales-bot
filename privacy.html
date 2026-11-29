@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính sách quyền riêng tư - Pancake AI Sales Bot</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; line-height: 1.6; color: #1f2937; background: #fff; }
+  h1 { font-size: 26px; margin-bottom: 4px; }
+  h2 { font-size: 19px; margin-top: 28px; }
+  .muted { color: #6b7280; font-size: 14px; }
+  code { background: #f3f4f6; padding: 1px 5px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<h1>Chính sách quyền riêng tư</h1>
+<p class="muted">Pancake AI Sales Bot (tiện ích Chrome) · Cập nhật: 30/11/2026 · <a href="./">Trang chủ</a></p>
+
+<p>Pancake AI Sales Bot là tiện ích Chrome giúp chủ shop trả lời khách trên các trang bán hàng kết nối với Pancake và ghi đơn đã chốt vào Google Sheet của chính chủ shop. Trang này giải thích tiện ích dùng dữ liệu nào và dùng như thế nào.</p>
+
+<h2>1. Dữ liệu tiện ích xử lý</h2>
+<ul>
+  <li><b>Tin nhắn và bình luận của khách</b> trên các trang chủ shop đã kết nối (lấy qua Pancake bằng token do chủ shop nhập), để soạn câu trả lời.</li>
+  <li><b>Thông tin đơn hàng</b> khách tự gửi (tên, số điện thoại, địa chỉ, sản phẩm), để lập đơn và ghi vào Google Sheet của chủ shop.</li>
+  <li><b>Cài đặt của chủ shop</b> (sản phẩm, giá, key AI, token trang), lưu trong bộ nhớ của trình duyệt (<code>chrome.storage.local</code>) trên máy chủ shop.</li>
+</ul>
+
+<h2>2. Quyền Google</h2>
+<p>Tiện ích chỉ xin quyền <code>drive.file</code>: <b>chỉ truy cập file Google Sheet do tiện ích tạo</b> khi chủ shop bấm "Tạo file nhận đơn". Tiện ích không xem, không đọc và không sửa bất kỳ file nào khác trong Google Drive của bạn. Bạn có thể thu hồi quyền bất cứ lúc nào tại <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>.</p>
+<p>Việc dùng dữ liệu nhận được từ API của Google tuân thủ <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Chính sách dữ liệu người dùng của Google API Services</a>, bao gồm các yêu cầu Sử dụng có giới hạn (Limited Use).</p>
+
+<h2>3. Dữ liệu được gửi đi đâu</h2>
+<ul>
+  <li><b>Pancake</b>: để đọc tin nhắn và gửi câu trả lời trên trang của chủ shop.</li>
+  <li><b>Nhà cung cấp AI do chủ shop chọn</b> (vd Google Gemini, bằng key của chủ shop): nội dung hội thoại cần thiết để soạn câu trả lời.</li>
+  <li><b>Google Sheets</b>: dòng đơn hàng ghi vào file do tiện ích tạo trong Drive của chủ shop.</li>
+</ul>
+<p>Người phát triển tiện ích <b>không có máy chủ riêng</b>, không thu thập, không lưu, không bán và không chia sẻ dữ liệu của chủ shop hay của khách cho bên nào khác.</p>
+
+<h2>4. Lưu trữ và xóa dữ liệu</h2>
+<p>Dữ liệu nằm trên máy của chủ shop (bộ nhớ trình duyệt), trong tài khoản Pancake và Google Sheet của chủ shop. Gỡ tiện ích sẽ xóa dữ liệu trong bộ nhớ trình duyệt. File Google Sheet do chủ shop sở hữu và tự xóa khi muốn.</p>
+
+<h2>5. Liên hệ</h2>
+<p>Thắc mắc về quyền riêng tư: <a href="mailto:vubinhan094@gmail.com">vubinhan094@gmail.com</a> (CTY BÌNH AN AGENT).</p>
+</body>
+</html>
